@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore | Premium Tech Gear</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand"><a href="#/">TechStore.</a></div>
+        <ul class="nav-links">
+            <li><a href="#/catalog" class="nav-link">Shop</a></li>
+            <li><a href="#/cart" class="nav-link cart-link">Cart <span id="cart-count" class="badge">0</span></a></li>
+            <li id="auth-nav" class="auth-group"></li> 
+        </ul>
+    </nav>
+
+    <main id="app-root"></main>
+
+    <footer class="footer">
+        <p>&copy; 2026 TechStore. Engineered for Excellence.</p>
+    </footer>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
